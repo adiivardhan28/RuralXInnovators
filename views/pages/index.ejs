@@ -1,0 +1,92 @@
+<div class="dashboard-header">
+    <div class="header-top">
+        <div class="user-greeting">
+            <div class="user-avatar">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <div>
+                <h1 style="font-size: 1.1rem; opacity: 0.9; font-weight: 500;">
+                    <%= __('dashboard_welcome') %>
+                </h1>
+                <h1 style="font-size: 1.5rem;">
+                    <%= user ? user.name : 'Farmer' %>
+                </h1>
+            </div>
+        </div>
+        <a href="/auth/logout" class="logout-btn" title="Logout" aria-label="Logout">
+            <i class="fas fa-sign-out-alt"></i>
+        </a>
+    </div>
+</div>
+
+<div class="dashboard-content">
+    <div class="section-title">
+        <%= __('essential_tools') %>
+    </div>
+
+    <div class="action-grid">
+        <!-- Module 1: Plant Health (CNN) -->
+        <a href="#" class="action-card">
+            <div class="card-icon bg-green">
+                <i class="fas fa-leaf"></i>
+            </div>
+            <div class="card-content">
+                <h3>
+                    <%= __('crop_doctor') %>
+                </h3>
+                <p>
+                    <%= __('crop_doctor_desc') %>
+                </p>
+            </div>
+            <i class="fas fa-chevron-right card-arrow"></i>
+        </a>
+
+        <!-- Module 2: Breaking Literacy Barrier (NLP Voice) -->
+        <a href="#" class="action-card">
+            <div class="card-icon bg-blue">
+                <i class="fas fa-comment-dots"></i>
+            </div>
+            <div class="card-content">
+                <h3>
+                    <%= __('ask_krishi') %>
+                </h3>
+                <p>
+                    <%= __('ask_krishi_desc') %>
+                </p>
+            </div>
+            <i class="fas fa-chevron-right card-arrow"></i>
+        </a>
+
+        <!-- Module 3: Precision Safety (GIS) -->
+        <a href="#" class="action-card">
+            <div class="card-icon bg-red">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="card-content">
+                <h3>
+                    <%= __('sos_emergency') %>
+                </h3>
+                <p>
+                    <%= __('sos_desc') %>
+                </p>
+            </div>
+            <i class="fas fa-chevron-right card-arrow"></i>
+        </a>
+
+        <!-- Module 4: Market / Weather -->
+        <a href="#" class="action-card">
+            <div class="card-icon bg-purple">
+                <i class="fas fa-cloud-sun"></i>
+            </div>
+            <div class="card-content">
+                <h3>
+                    <%= __('weather_mandi') %>
+                </h3>
+                <p>
+                    <%= __('weather_desc') %>
+                </p>
+            </div>
+            <i class="fas fa-chevron-right card-arrow"></i>
+        </a>
+    </div>
+</div>

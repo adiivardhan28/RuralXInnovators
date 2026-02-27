@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Krishi Mitra - Select Language</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Inline critical styles for fast loading of first screen */
+        :root {
+            --primary-color: #2e7d32;
+            --bg-color: #f4f6f4;
+            --surface-color: #ffffff;
+            --text-primary: #1a1a1a;
+            --border-radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .lang-container {
+            width: 100%;
+            max-width: 480px;
+            background-color: var(--surface-color);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 2rem 1.5rem;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            margin-top: 2rem;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #60ad5e, #2e7d32);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+            box-shadow: 0 8px 16px rgba(46, 125, 50, 0.3);
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .lang-grid {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .lang-btn {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: all 0.2s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        .lang-btn:active {
+            background: #f5f5f5;
+            transform: scale(0.98);
+            border-color: var(--primary-color);
+        }
+
+        .lang-icon {
+            width: 48px;
+            height: 48px;
+            background: #e8f5e9;
+            color: var(--primary-color);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-right: 1.5rem;
+            font-weight: bold;
+        }
+
+        .lang-text h2 {
+            font-size: 1.25rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .lang-text span {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* Interactive tap anywhere overlay to bypass browser autoplay restrictions */
+        #tap-to-start {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.9);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Critical for playing audio on modern browsers (requires user interaction first) -->
+    <div id="tap-to-start">
+        <i class="fas fa-hand-pointer" style="font-size: 4rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+        <h2>Tap anywhere to start</h2>
+        <p style="margin-top:0.5rem; font-size: 0.9rem;">स्क्रीन को छुएं / స్క్రీన్ తాకండి</p>
+    </div>
+
+    <div class="lang-container">
+        <div class="header">
+            <div class="logo">
+                <i class="fas fa-tractor"></i>
+            </div>
+            <h1>Choose Your Language</h1>
+            <h1>अपनी भाषा चुनें</h1>
+            <h1>మీ భాషను ఎంచుకోండి</h1>
+        </div>
+
+        <div class="lang-grid">
+            <a href="/lang/en" class="lang-btn">
+                <div class="lang-icon">A</div>
+                <div class="lang-text">
+                    <h2>English</h2>
+                    <span>Select English to continue</span>
+                </div>
+            </a>
+
+            <a href="/lang/hi" class="lang-btn">
+                <div class="lang-icon">अ</div>
+                <div class="lang-text">
+                    <h2>हिन्दी</h2>
+                    <span>आगे बढ़ने के लिए हिन्दी चुनें</span>
+                </div>
+            </a>
+
+            <a href="/lang/te" class="lang-btn">
+                <div class="lang-icon">అ</div>
+                <div class="lang-text">
+                    <h2>తెలుగు</h2>
+                    <span>కొనసాగడానికి తెలుగు ఎంచుకోండి</span>
+                </div>
+            </a>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem; color: #888;">
+            <i class="fas fa-volume-up" style="font-size: 2rem; margin-bottom: 0.5rem; color: #2e7d32;"></i>
+            <p style="font-size: 0.85rem;">App will speak loudly in selected language<br>ऐप चुनी गई भाषा में स्पष्ट रूप
+                से बोलेगा</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const overlay = document.getElementById('tap-to-start');
+
+            // Browsers block autoplay audio. We must wait for first click.
+            overlay.addEventListener('click', () => {
+                overlay.style.display = 'none';
+
+                // Play custom multi-language greeting sequentially or merged 
+                // We'll stream the multi-lingual prompt specifically targeted for user interaction
+                const prompt = "Please choose your language. कृपया अपनी भाषा चुनें। దయచేసి ఇక్కడ మీ భాషను ఎంచుకోండి.";
+
+                // Using the 'en' lang code because the backend OpenAI nova model handles multi-lingual text naturally 
+                const url = `/api/tts?text=${encodeURIComponent(prompt)}&lang=en`;
+
+                const audio = new Audio(url);
+
+                audio.play().catch(e => {
+                    console.warn("Audio play blocked by browser.", e);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

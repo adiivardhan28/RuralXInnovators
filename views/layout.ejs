@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title><%- typeof title !='undefined' ? title : 'Rural AI Platform' %></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+  <div class="app-container">
+    <% if (error) { %>
+      <div class="toast error-toast">
+        <i class="fas fa-exclamation-circle"></i>
+        <%= error %>
+      </div>
+      <% } %>
+
+        <%- body %>
+  </div>
+
+  <!-- Global Context-Aware Voice Assistant -->
+  <div class="fab-voice"
+    aria-label="<%= typeof voice_instruction !== 'undefined' ? voice_instruction : __('voice_assistant_active') %>"
+    data-speak-text="<%= typeof voice_instruction !== 'undefined' ? voice_instruction : __('voice_assistant_active') %>">
+    <i class="fas fa-microphone"></i>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+
+</html>
